@@ -11,6 +11,15 @@ LOGIN_DATA = {
     }
 }
 
+PRODUCTS_DATA = {
+    "search_product": {
+        "name": "Fancy Green Top"
+    },
+    "invalid_search_product": {
+        "name": "Nonexistent Product"
+    }
+}
+
 # registerData = {
 #     "valid_user": {
 #         "name": "Rizki Nusacode",
