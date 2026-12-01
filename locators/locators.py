@@ -6,3 +6,6 @@ class locator:
     btnLogout = ("link", "Logout")
     btnProducts = ("link", "Products")
     txtSearch = ("Search Product", True)
+    btnSubmitSearch = ("button", "submit_search")
+
+    # page.locator("#submit_search")
